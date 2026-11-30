@@ -1,1 +1,24 @@
-<p>login works!</p>
+<div class="container w-75">
+
+
+    <div class="card d-flex align-items-center p-3">
+        <div class="card-title">
+            <h3 class="bg-gray">Login</h3>
+        </div>
+
+        <div class="card-body">
+            <form [formGroup]="loginForm" (ngSubmit)="submit()" class="form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="email" formControlName="userName" placeholder="Enter your username">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" formControlName="password" placeholder="Enter your password">
+                </div>
+                <button class="btn btn-secondary" type="reset" (onclick)="resetLoginForm()">Reset</button>
+                <button class="btn btn-primary" type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+</div>
